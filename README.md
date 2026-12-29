@@ -68,3 +68,8 @@ npm run dev
 ```
 npx convex dev
 ```
+
+
+## Credits
+
+The notes and sign-in are based on Antonio Erdeljac's Notion clone tutorial.
